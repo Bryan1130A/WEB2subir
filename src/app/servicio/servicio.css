@@ -1,34 +1,93 @@
-.nosotros{
-    max-width: 900px;
+:host{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    max-width: 1100px;
     margin: 40px auto;
-    padding: 30px;
+    padding: 0 20px;
+}
+
+.servicio{
+    width: 300px;
     background: #ffffff;
     border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.2);
+    display: flex;
+    flex-direction: column;
+    border-top: 5px solid #e73609de;
+    transition: transform .2s;
 }
 
-.nosotros h1{
-    text-align: center;
-    color: #1976d2;
-    margin-bottom: 20px;
+.servicio:hover{
+    transform: translateY(-5px);
 }
 
-.nosotros h2{
-    color: #1976d2;
-    margin-top: 25px;
-}
-
-.nosotros p{
-    text-align: justify;
-    line-height: 1.8;
-    color: #444;
-}
-
-.nosotros ul{
-    margin-top: 15px;
-    padding-left: 20px;
-}
-
-.nosotros li{
+.servicio .categoria{
+    align-self: flex-start;
+    background: #e73609de;
+    color: white;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: .8em;
     margin-bottom: 10px;
 }
+
+.servicio h3{
+    color: #1976d2;
+    margin: 10px 0;
+}
+
+.servicio p{
+    color: #555;
+    line-height: 1.6;
+    flex: 1;
+}
+
+.servicio .detalles{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0 10px;
+}
+
+.servicio .precio{
+    background: #28a745;
+    color: white;
+    font-weight: bold;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+.servicio .tiempo{
+    color: #666;
+    font-size: .85em;
+}
+
+.servicio .gratis{
+    background: #ffc107;
+    color: #333;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.servicio .btn{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: #1976d2;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.servicio .btn:hover{
+    background: #12569b;
+}
+

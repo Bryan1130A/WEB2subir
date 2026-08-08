@@ -1,1 +1,19 @@
-<p>productos works!</p>
+@for (producto of productos; track producto.id) {
+
+<div class="producto">
+
+    <img [src]="producto.url" [alt]="producto.nombre">
+
+    <h2>{{ producto.nombre }}</h2>
+    <h3>${{ producto.precio }}</h3>
+    <p>Stock: {{ producto.stock }}</p>
+
+    @if (producto.stock > 0) {
+        <p class="disponible">Disponible</p>
+    } @else {
+        <p class="agotado">Agotado</p>
+    }
+
+</div>
+
+}

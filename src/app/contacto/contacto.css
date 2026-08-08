@@ -1,0 +1,70 @@
+body{
+    background:#f4f6f9;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.formulario{
+    width:420px;
+    margin:50px auto;
+    background:#ffffff;
+    border-top:8px solid #ff6b00;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.titulo{
+    text-align:center;
+    color:#222;
+    font-size:32px;
+    margin-bottom:25px;
+}
+
+.etiqueta{
+    display:block;
+    margin-top:15px;
+    margin-bottom:6px;
+    color:#333;
+    font-weight:bold;
+}
+
+.campo{
+    width:100%;
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    font-size:15px;
+    transition:.3s;
+}
+
+.campo:focus{
+    border-color:#ff6b00;
+    outline:none;
+    box-shadow:0 0 8px rgba(255,107,0,.3);
+}
+
+.error{
+    color:#d62828;
+    font-size:13px;
+    display:block;
+    margin-top:5px;
+}
+
+.boton{
+    width:100%;
+    margin-top:25px;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:#ff6b00;
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.boton:hover{
+    background:#e65c00;
+    transform:scale(1.03);
+}

@@ -1,36 +1,29 @@
-<section class="nosotros">
+@for (servicio of servicios; track servicio.id) {
 
-    <h1>Sobre Nosotros</h1>
+  <div class="servicio">
 
-    <p>
-        Bienvenido a <strong>Mi Tienda Virtual</strong>, una empresa dedicada a ofrecer
-        productos de calidad con precios accesibles y una excelente atención al cliente.
-        Nuestro objetivo es brindar una experiencia de compra rápida, segura y confiable.
-    </p>
+    <span class="categoria">{{servicio.categoria}}</span>
 
-    <h2>Misión</h2>
+    <h3>{{servicio.nombre}}</h3>
 
-    <p>
-        Satisfacer las necesidades de nuestros clientes ofreciendo productos de calidad,
-        un servicio eficiente y soluciones innovadoras que generen confianza y satisfacción.
-    </p>
+    <p>{{servicio.descripcion}}</p>
 
-    <h2>Visión</h2>
+    <div class="detalles">
+      <span class="precio">${{servicio.precio}}</span>
+      <span class="tiempo">⏱ {{servicio.tiempo}}</span>
+    </div>
 
-    <p>
-        Ser una tienda virtual líder a nivel nacional, reconocida por la calidad de nuestros
-        productos, la innovación y el compromiso con nuestros clientes.
-    </p>
+    @if (servicio.precio === 0) {
 
-    <h2>Valores</h2>
+      <p class="gratis">Servicio Gratuito</p>
 
-    <ul>
-        <li> Responsabilidad</li>
-        <li> Honestidad</li>
-        <li> Compromiso</li>
-        <li> Calidad</li>
-        <li> Innovación</li>
-        <li> Respeto</li>
-    </ul>
+    } @else {
 
-</section>
+      <a class="btn" href="/Contacto">Solicitar Servicio</a>
+
+    }
+
+  </div>
+
+}
+
